@@ -9,7 +9,7 @@ Você deve criar um projeto em C# ou DotNet Framework utilizando o Visual Studio
 Exercício 1 (5 pontos) - Crie uma classe para realizar o cálculo de Bhaskara. A fórmula de Bhaskara é um cálculo matemático para determinar as raízes de uma função de segundo grau por meio de seus coeficientes. Esse coeficiente que multiplica a variável desconhecida (x) das equações.  
 A termologia da fórmula é uma homenagem ao seu criador, o professor e astrólogo indiano Bhaskara Akaria. Ele é tido como um dos principais matemáticos do século XII. 
 
- 
+ ![](https://github.com/lucascardosoroscoe/ProvaLucasRoscoeFinal/blob/master/Formula1.png)
 A figura dentro da raiz na fórmula de Bhaskara é nomeada de discriminante. Seu símbolo é a letra grega delta e apresenta a determinada fórmula:
 
  
