@@ -13,7 +13,8 @@ A termologia da fórmula é uma homenagem ao seu criador, o professor e astrólo
 
 A figura dentro da raiz na fórmula de Bhaskara é nomeada de discriminante. Seu símbolo é a letra grega delta e apresenta a determinada fórmula:
 
- 
+ ![](https://github.com/lucascardosoroscoe/ProvaLucasRoscoeFinal/blob/master/Formula2.png)
+
 • Se o delta for maior que zero, a equação terá dois valores reais e distintos;
 • Se o delta for igual a zero, a equação terá somente um valor real ou dois resultados iguais; 
 • Se o delta for menor que zero, a equação não possuirá valores reais. 
